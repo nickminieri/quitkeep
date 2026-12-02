@@ -1,0 +1,18 @@
+# QuitKeep
+
+> QuitKeep is a free iPhone app (iOS 18.0 or later) for quitting vaping, smoking, nicotine pouches, alcohol or another habit. You pledge each morning and a tree grows with every day you keep. It counts days and money kept, has a recovery timeline with sources for nicotine and alcohol quits, and has tools for the minutes a craving lasts. No account, no ads. What you enter about your quit stays on your iPhone. English, German and French. Made by one person. A tracker, not a medical treatment.
+
+## Key facts
+- Platform: iPhone, iOS 18.0 or later; no iPad, Android or Apple Watch app
+- Price: free to download and use; optional QuitKeep Plus, $29.99 a year after a free week, or $79.99 once (US prices)
+- Free: day counter, daily pledge, the tree, craving tools (breathing, 15-minute timer, grounding, a small game, your reasons, one-tap call or text to a chosen person), recovery timeline, money kept, milestones, Home Screen and Lock Screen widgets, reminders, Face ID lock, export and backup, two quits at once
+- Plus: a third quit and more, a cut-down plan for nicotine quits with its counter widget, a tree that follows the real seasons or stays under a chosen sky, craving insights over 90 days or all time
+- Quit types: alcohol, smoking, vaping, nicotine pouches, cannabis, gambling, sugar, caffeine, social media, or something else
+- After a slip: only the current streak counter restarts; total days and the longest streak are never erased
+- Privacy: no account, no ads, no sync; quit data is stored only on the iPhone; the app sends one thing, an anonymous count of how the Plus offer is used (no identifier, on by default, can be switched off in Settings)
+- Not a medical device; gives no medical advice. People who drink heavily or daily should talk to a doctor before stopping.
+
+## Pages
+- [What is QuitKeep? Facts and questions](https://nickminieri.github.io/quitkeep/what-is-quitkeep.html)
+- [Main page: research, support, terms, privacy](https://nickminieri.github.io/quitkeep/)
+- [App Store](https://apps.apple.com/app/id6784056917)
