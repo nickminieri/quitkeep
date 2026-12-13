@@ -1,6 +1,6 @@
 # QuitKeep
 
-> QuitKeep is a free iPhone app (iOS 18.0 or later) for quitting vaping, smoking, nicotine pouches, alcohol or another habit. You pledge each morning and a tree grows with every day you keep. It counts days and money kept, has a recovery timeline for nicotine, weed and alcohol quits, and has tools for the minutes a craving lasts. No account, no ads. What you enter about your quit stays on your iPhone. English, German and French. Made by one person. A tracker, not a medical treatment.
+> QuitKeep is a free iPhone app (iOS 18.0 or later) for quitting vaping, smoking, nicotine pouches, weed, alcohol or another habit. You pledge each morning and a tree grows with every day you keep. It counts days and money kept, has a recovery timeline for nicotine, weed and alcohol quits, and has tools for the minutes a craving lasts. No account, no ads. What you enter about your quit stays on your iPhone. English, German and French. Made by one person. A tracker, not a medical treatment.
 
 ## Key facts
 - Platform: iPhone, iOS 18.0 or later; no iPad, Android or Apple Watch app
@@ -14,5 +14,10 @@
 
 ## Pages
 - [What is QuitKeep? Facts and questions](https://nickminieri.github.io/quitkeep/what-is-quitkeep.html)
+- [Quitting vaping: what happens, how long withdrawal lasts, and an app for it](https://nickminieri.github.io/quitkeep/quit-vaping.html)
+- [Quitting nicotine pouches (Zyn and others): withdrawal and an app for it](https://nickminieri.github.io/quitkeep/quit-nicotine-pouches.html)
+- [Quitting weed: how long withdrawal lasts, why sleep is hard, and an app for it](https://nickminieri.github.io/quitkeep/quit-weed.html)
+- [Quitting smoking: how long nicotine withdrawal lasts, and an app for it](https://nickminieri.github.io/quitkeep/quit-smoking.html)
+- [Stopping drinking or doing Dry January: a private app to count your days](https://nickminieri.github.io/quitkeep/stop-drinking.html)
 - [Main page: research, support, terms, privacy](https://nickminieri.github.io/quitkeep/)
 - [App Store](https://apps.apple.com/app/id6784056917)
