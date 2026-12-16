@@ -21,3 +21,17 @@
 - [Stopping drinking or doing Dry January: a private app to count your days](https://nickminieri.github.io/quitkeep/stop-drinking.html)
 - [Main page: research, support, terms, privacy](https://nickminieri.github.io/quitkeep/)
 - [App Store](https://apps.apple.com/app/id6784056917)
+
+## Deutsch
+- [Mit dem Dampfen aufhören: was passiert, wie lange der Entzug dauert und eine App dafür](https://nickminieri.github.io/quitkeep/de/dampfen-aufhoeren.html)
+- [Mit Nikotinbeuteln aufhören (Zyn und andere): Entzug und eine App dafür](https://nickminieri.github.io/quitkeep/de/nikotinbeutel-aufhoeren.html)
+- [Mit dem Kiffen aufhören: wie lange der Entzug dauert, warum Schlafen schwerfällt und eine App dafür](https://nickminieri.github.io/quitkeep/de/kiffen-aufhoeren.html)
+- [Mit dem Rauchen aufhören: wie lange der Nikotinentzug dauert und eine App dafür](https://nickminieri.github.io/quitkeep/de/rauchen-aufhoeren.html)
+- [Mit dem Trinken aufhören oder Dry January: eine private App, die deine Tage zählt](https://nickminieri.github.io/quitkeep/de/alkohol-aufhoeren.html)
+
+## Français
+- [Arrêter de vapoter : ce qui se passe, combien de temps dure le sevrage et une app pour ça](https://nickminieri.github.io/quitkeep/fr/arreter-de-vapoter.html)
+- [Arrêter les sachets de nicotine (Zyn et autres) : le sevrage et une app pour ça](https://nickminieri.github.io/quitkeep/fr/arreter-les-sachets-de-nicotine.html)
+- [Arrêter le cannabis : combien de temps dure le sevrage, pourquoi il est difficile de dormir et une app pour ça](https://nickminieri.github.io/quitkeep/fr/arreter-le-cannabis.html)
+- [Arrêter de fumer : combien de temps dure le sevrage nicotinique et une app pour ça](https://nickminieri.github.io/quitkeep/fr/arreter-de-fumer.html)
+- [Arrêter l’alcool ou faire un Dry January : une app privée pour compter tes jours](https://nickminieri.github.io/quitkeep/fr/arreter-l-alcool.html)
